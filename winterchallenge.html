@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vondern Kids Winter Challenge — Partner with us to reach families actively exploring your community this winter.">
+  <title>Vondern Kids Winter Challenge</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+  <a href="index.html" class="logo">
+    <img src="pics/vondernlogo.webp" alt="Vondern Logo">
+  </a>
+  <ul class="nav-links">
+    <li><a href="forbusinesses.html">BUSINESSES</a></li>
+    <li><a href="fortowns.html">TOWNS</a></li>
+    <li><a href="forcreators.html">CREATORS</a></li>
+    <li><a href="bustrips.html">BUS TRIPS</a></li>
+    <li><a href="winterchallenge.html">WINTER CHALLENGE</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+
+  <div class="nav-actions">
+    <a href="https://www.instagram.com/vondernapp/" target="_blank" class="ig-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+      </svg>
+    </a>
+    <button class="hamburger" onclick="toggleMenu()">
+      ☰
+    </button>
+  </div>
+</nav>
+
+<!-- Winter Challenge Sub-Nav -->
+<nav class="wc-subnav">
+  <a href="#about">About the Challenge</a>
+  <a href="#levels">Partnership Levels</a>
+  <a href="#how">How It Works</a>
+  <a href="#faq">FAQ</a>
+  <a href="#join" class="pill-btn-blue" style="padding: 8px 20px; margin: 0; font-size: 0.75rem;">Become a Partner</a>
+</nav>
+
+<main class="wc-page">
+
+  <!-- Hero -->
+  <section class="wc-hero" id="about">
+    <div class="wc-hero-copy">
+      <h1>The Vondern<br>Kids Winter Challenge</h1>
+      <p class="wc-tagline">Be Part of Their Next Family Adventure!</p>
+      <p>A community-wide challenge getting kids off their screens, out exploring, and supporting local businesses across our region.</p>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="wc-stats">
+    <div class="wc-stat">
+      <span class="wc-symbol">▦</span>
+      <div><strong>5,000</strong> Free Adventure Cards (goal)</div>
+    </div>
+    <div class="wc-stat">
+      <span class="wc-symbol">♧</span>
+      <div><strong>Local</strong> Families</div>
+    </div>
+    <div class="wc-stat">
+      <span class="wc-symbol">△</span>
+      <div><strong>25</strong> Winter Activities</div>
+    </div>
+    <div class="wc-stat">
+      <span class="wc-symbol">⌂</span>
+      <div><strong>Support</strong> Local Businesses</div>
+    </div>
+  </section>
+
+  <!-- Why Partner / How It Works -->
+  <section class="wc-two-col">
+    <div class="wc-col">
+      <h2>Why Partner With Vondern?</h2>
+      <ul class="check-list">
+        <li>✓ Increase visibility during the slower winter months.</li>
+        <li>✓ Reach families actively looking for things to do.</li>
+        <li>✓ Bring new customers through your doors.</li>
+        <li>✓ Be part of a positive, community-focused initiative.</li>
+      </ul>
+    </div>
+    <div class="wc-col wc-col-border" id="how">
+      <h2>How It Works</h2>
+      <ol class="wc-steps">
+        <li><span class="wc-step-num">1</span> Kids receive a free adventure card with 25 winter activities.</li>
+        <li><span class="wc-step-num">2</span> Families complete at least 10 activities to earn a prize.</li>
+        <li><span class="wc-step-num">3</span> A QR code connects families to recommended places to go, participating businesses, and special offers.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Partnership Levels -->
+  <section class="wc-pricing" id="levels">
+    <div class="content-wrapper">
+      <h2 style="text-align: center; color: #fff; margin-bottom: 30px;">Choose Your Partnership Level</h2>
+      <div class="wc-tiers">
+
+        <article class="wc-tier">
+          <div class="wc-tier-head" style="background: #fff3d7;">
+            <h3>Community Partner</h3>
+            <div class="wc-price">$50</div>
+          </div>
+          <ul class="check-list">
+            <li>✓ Business name listed in the Winter Challenge Guide</li>
+            <li>✓ Website link</li>
+          </ul>
+          <a href="#join" class="pill-btn-blue" style="margin: 10px 18px 18px;">Choose Community</a>
+        </article>
+
+        <article class="wc-tier">
+          <div class="wc-tier-head" style="background: #bceeee;">
+            <h3>Featured Partner</h3>
+            <div class="wc-price">$100</div>
+          </div>
+          <ul class="check-list">
+            <li>✓ Everything in Community, plus:</li>
+            <li>✓ Business photo + brief description</li>
+            <li>✓ Highlighted in the online guide</li>
+          </ul>
+          <a href="#join" class="pill-btn-blue" style="margin: 10px 18px 18px;">Choose Featured</a>
+        </article>
+
+        <article class="wc-tier">
+          <div class="wc-tier-head" style="background: #edf7b5;">
+            <h3>Adventure Partner</h3>
+            <div class="wc-price">$250</div>
+          </div>
+          <ul class="check-list">
+            <li>✓ Everything in Featured, plus:</li>
+            <li>✓ Dedicated social media spotlight</li>
+            <li>✓ Feature in The Local Lowdown newsletter (600+ subscribers)</li>
+          </ul>
+          <a href="#join" class="pill-btn-blue" style="margin: 10px 18px 18px;">Choose Adventure</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Become a Partner -->
+  <section class="wc-join" id="join">
+    <div class="content-wrapper">
+      <h2 style="text-align: center; margin-bottom: 10px;">Become a Winter Challenge Partner</h2>
+      <p style="text-align: center; max-width: 600px; margin: 0 auto 30px;">Fill out the form below to get started. We'll follow up with next steps and payment details.</p>
+
+      <div class="wc-join-cta">
+        <a href="https://3d59fc52.sibforms.com/serve/MUIFAK2BJ3g3jAoQj354u1-SG7BF_5C4K1tQKGbKxq6WMepic24HPW9IuTkhFIguecfiq0Tkg-aLwvH_lHFnyYPWTNZAvQ7z0eDYx7vcrWrRG5rxHfRcgzWe2zpdh1Rp5MSaDzl3nNZPUOaibVYy3uQ5xaLec-5zfmzfAfyUlOaIk1x_kUHcQldE8_lWHFJNcdwC_w8M8mTyGXNOWQ==" target="_blank" class="pill-btn-green">Sign Up to Become a Winter Challenge Partner</a>
+      </div>
+
+      <div class="wc-questions">
+        <h3>Questions?</h3>
+        <p>We're happy to help!</p>
+        <a href="contact.html" class="pill-btn-blue">Contact Us</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wc-faq" id="faq">
+    <div class="content-wrapper">
+      <h2 style="text-align: center; margin-bottom: 30px;">Frequently Asked Questions</h2>
+      <div class="faq-container">
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>How do families find my business?</h3>
+            <span class="toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Through the online Winter Challenge Guide linked by the QR code on the adventure cards.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Do I have to offer a discount?</h3>
+            <span class="toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>No. Special offers are optional — but they're a great way to attract new families to your business.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>When does the challenge run?</h3>
+            <span class="toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>The Winter Challenge runs throughout the winter season. Partner signups are open now!</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <h3>Can I upgrade my partnership level later?</h3>
+            <span class="toggle-icon">+</span>
+          </div>
+          <div class="faq-answer">
+            <p>Yes! You can upgrade your partnership level at any time by contacting us.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="main-footer">
+  <div class="footer-container">
+    <div class="footer-section footer-left">
+      <nav class="footer-links">
+        <a href="info.html.html">GET THE APP</a>
+        <a href="howitworks.html">HOW IT WORKS</a>
+        <a href="explore.html">EXPLORE</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">CONTACT</a>
+      </nav>
+    </div>
+    <div class="footer-section footer-center">
+      <img src="pics/footerlogo.webp" alt="Vondern Logo" class="logo-image" width="263" height="60">
+      <h2>Scroll Less. Explore More.</h2>
+      <p>Your next favorite place is closer than you think</p>
+    </div>
+    <div class="footer-section footer-right">
+      <div class="social-box">
+        <a href="https://www.instagram.com/vondernapp" target="_blank">
+          <img src="pics/whiteinstalogo.webp" alt="Instagram" class="social-icon">
+        </a>
+      </div>
+      <nav class="footer-links-alt">
+        <a href="#">GET THE VONDERN APP</a>
+        <a href="#">JOIN OUR NEWSLETTER</a>
+      </nav>
+    </div>
+  </div>
+  <div class="footer-legal">
+    <p>@2026 Vondern | Privacy Policy | Terms</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
