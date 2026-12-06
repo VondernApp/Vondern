@@ -6,6 +6,468 @@
   <meta name="description" content="Vondern Kids Winter Challenge — Partner with us to reach families actively exploring your community this winter.">
   <title>Vondern Kids Winter Challenge</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    /* WINTER CHALLENGE GENERAL STYLING */
+
+    .winter-why,
+    .winter-how,
+    .partnership-section,
+    .winter-signup {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 55px 24px;
+    }
+
+    /* HERO */
+
+    .winter-hero {
+      position: relative;
+      background: url('pics/winterchallenge.png') center center / cover no-repeat;
+      min-height: 520px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .winter-hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to right,
+        rgba(255,255,255,0.92) 0%,
+        rgba(255,255,255,0.75) 45%,
+        rgba(255,255,255,0.15) 70%,
+        transparent 100%
+      );
+      z-index: 1;
+    }
+
+    .hero-content-wrapper {
+      position: relative;
+      z-index: 2;
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 60px 40px 30px;
+      width: 100%;
+    }
+
+    .hero-text {
+      max-width: 580px;
+    }
+
+    .sparkle {
+      display: inline-flex;
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .sparkle svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    .winter-hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      color: #1a3a2a;
+      margin-bottom: 18px;
+      line-height: 1.15;
+    }
+
+    .winter-hero h1 .line-top {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: clamp(28px, 4vw, 42px);
+      margin-bottom: 2px;
+    }
+
+    .hero-subtitle {
+      display: inline;
+      font-family: 'Georgia', serif;
+      font-style: italic;
+      font-size: clamp(20px, 3vw, 28px);
+      color: #1a3a2a;
+      background: linear-gradient(180deg, transparent 55%, #fef3c7 55%);
+      padding: 2px 8px;
+      line-height: 1.6;
+    }
+
+    .winter-hero .hero-desc {
+      font-size: 17px;
+      color: #333;
+      line-height: 1.7;
+      margin-top: 22px;
+      max-width: 500px;
+    }
+
+    /* STATS BAR */
+
+    .winter-stats {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 1000px;
+      margin: 0 auto;
+      background: rgba(232, 247, 250, 0.92);
+      border-radius: 14px;
+      padding: 18px 10px;
+      transform: translateY(-30px);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .stat-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 10px 8px;
+      text-align: left;
+    }
+
+    .stat-item + .stat-item {
+      border-left: 1.5px solid #c0dde3;
+    }
+
+    .stat-icon {
+      width: 32px;
+      height: 32px;
+      color: #1a3a2a;
+      flex-shrink: 0;
+    }
+
+    .stat-text strong {
+      display: block;
+      font-size: 22px;
+      color: #1a3a2a;
+      line-height: 1.2;
+    }
+
+    .stat-text span {
+      font-size: 13px;
+      color: #4a6a5a;
+    }
+
+    /* WHY PARTNER */
+
+    .winter-why h2,
+    .winter-how h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .winter-how h2 {
+      display: inline-block;
+      position: relative;
+      font-style: italic;
+    }
+
+    .winter-how h2::before {
+      content: '\201C';
+      margin-right: 2px;
+    }
+
+    .winter-how h2::after {
+      content: '\201D';
+      margin-left: 2px;
+    }
+
+    .winter-how {
+      text-align: center;
+    }
+
+    .brush-highlight {
+      position: relative;
+      display: inline-block;
+      padding: 0 6px;
+    }
+
+    .brush-highlight::before {
+      content: '';
+      position: absolute;
+      left: -16px;
+      right: -16px;
+      top: -2px;
+      bottom: -4px;
+      background: #fef3c7;
+      z-index: -1;
+      border-radius: 60% 15% 55% 10% / 40% 60% 30% 55%;
+      transform: rotate(-1deg) scaleY(0.95);
+      filter: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='r'%3E%3CfeTurbulence baseFrequency='0.04 0.08' numOctaves='3' seed='2'/%3E%3CfeDisplacementMap in='SourceGraphic' scale='6'/%3E%3C/filter%3E%3C/svg%3E#r");
+    }
+
+    .why-list {
+      list-style: none;
+      padding: 0;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .why-list li {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .why-list li::before {
+      content: "✓";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 32px;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: #2585a5;
+      color: white;
+      font-weight: bold;
+      font-size: 18px;
+    }
+
+    /* HOW IT WORKS */
+
+    .winter-how ol {
+      max-width: 800px;
+      margin: auto;
+      padding-left: 0;
+      list-style: none;
+      counter-reset: steps;
+    }
+
+    .winter-how li {
+      margin-bottom: 18px;
+      line-height: 1.7;
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      counter-increment: steps;
+    }
+
+    .winter-how li::before {
+      content: counter(steps);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 36px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: #2585a5;
+      color: #fff;
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 2px;
+    }
+
+    /* PARTNERSHIP SECTION */
+
+    .partnership-section {
+      background: #0a2948;
+      border-radius: 20px;
+      padding: 50px 40px;
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .partnership-section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      color: #fff;
+    }
+
+    .partnership-section .sparkle {
+      width: 30px;
+      height: 30px;
+      top: 4px;
+    }
+
+    /* PARTNERSHIP CARDS */
+
+    .partnership-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .partner-card {
+      border: none;
+      border-radius: 12px;
+      padding: 28px 22px;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 4px 14px rgba(0,0,0,.1);
+    }
+
+    .partner-card:nth-child(1) {
+      background: #fef3e2;
+    }
+
+    .partner-card:nth-child(2) {
+      background: #e2f0f5;
+    }
+
+    .partner-card:nth-child(3) {
+      background: #f5f5dc;
+    }
+
+    .partner-card h3 {
+      font-size: 22px;
+      text-align: center;
+      margin: 0 0 10px;
+      color: #0a2948;
+    }
+
+    .partner-price {
+      font-size: 42px;
+      font-weight: bold;
+      color: #0a2948;
+      text-align: center;
+      margin-bottom: 20px;
+      text-shadow: 0 0 12px rgba(37, 133, 165, 0.3), 0 0 24px rgba(37, 133, 165, 0.15);
+    }
+
+    .partner-card ul {
+      list-style: none;
+      padding-left: 0;
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .partner-card li {
+      line-height: 1.6;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .partner-card li::before {
+      content: "✓";
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: 0 0 22px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #2585a5;
+      color: #fff;
+      font-size: 13px;
+      font-weight: bold;
+      margin-top: 3px;
+    }
+
+    .partner-button {
+      display: block;
+      background: #2585a5;
+      color: #fff !important;
+      text-decoration: none;
+      text-align: center;
+      padding: 14px 18px;
+      border-radius: 7px;
+      font-weight: bold;
+      transition: background .2s ease;
+    }
+
+    .partner-button:hover {
+      background: #17647f;
+    }
+
+    .payment-note {
+      text-align: center;
+      font-size: 19px;
+      font-weight: bold;
+      margin: 35px auto 15px;
+      line-height: 1.6;
+      color: #fff;
+    }
+
+    /* SIGNUP */
+
+    .winter-signup {
+      text-align: center;
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media (max-width: 900px) {
+      .winter-hero {
+        min-height: 400px;
+        background-position: right center;
+      }
+
+      .hero-content-wrapper {
+        padding: 40px 24px 20px;
+      }
+
+      .hero-text {
+        max-width: 100%;
+      }
+
+      .winter-hero::before {
+        background: linear-gradient(
+          to right,
+          rgba(255,255,255,0.95) 0%,
+          rgba(255,255,255,0.85) 60%,
+          rgba(255,255,255,0.5) 100%
+        );
+      }
+    }
+
+    @media (max-width: 768px) {
+      .winter-stats {
+        grid-template-columns: repeat(2, 1fr);
+        transform: translateY(-15px);
+        margin-left: 18px;
+        margin-right: 18px;
+      }
+
+      .stat-item:nth-child(1),
+      .stat-item:nth-child(2) {
+        border-bottom: 1.5px solid #c0dde3;
+      }
+
+      .stat-item:nth-child(odd) {
+        border-left: none;
+      }
+
+      .partnership-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .partner-card {
+        padding: 25px 20px;
+      }
+
+      .winter-why,
+      .winter-how,
+      .partnership-section,
+      .winter-signup {
+        padding: 35px 18px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .winter-stats {
+        grid-template-columns: 1fr;
+      }
+
+      .stat-item {
+        border-left: none !important;
+        border-bottom: 1.5px solid #c0dde3;
+      }
+
+      .stat-item:last-child {
+        border-bottom: none;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -52,103 +514,139 @@
 <main class="wc-page">
 
   <!-- Hero -->
-  <section class="wc-hero" id="about">
-    <div class="wc-hero-copy">
-      <h1>The Vondern<br>Kids Winter Challenge</h1>
-      <p class="wc-tagline">Be Part of Their Next Family Adventure!</p>
-      <p>A community-wide challenge getting kids off their screens, out exploring, and supporting local businesses across our region.</p>
-    </div>
-  </section>
-
-  <!-- Stats -->
-  <section class="wc-stats">
-    <div class="wc-stat">
-      <span class="wc-symbol">▦</span>
-      <div><strong>5,000</strong> Free Adventure Cards (goal)</div>
-    </div>
-    <div class="wc-stat">
-      <span class="wc-symbol">♧</span>
-      <div><strong>Local</strong> Families</div>
-    </div>
-    <div class="wc-stat">
-      <span class="wc-symbol">△</span>
-      <div><strong>25</strong> Winter Activities</div>
-    </div>
-    <div class="wc-stat">
-      <span class="wc-symbol">⌂</span>
-      <div><strong>Support</strong> Local Businesses</div>
-    </div>
-  </section>
-
-  <!-- Why Partner / How It Works -->
-  <section class="wc-two-col">
-    <div class="wc-col">
-      <h2>Why Partner With Vondern?</h2>
-      <ul class="check-list">
-        <li>✓ Increase visibility during the slower winter months.</li>
-        <li>✓ Reach families actively looking for things to do.</li>
-        <li>✓ Bring new customers through your doors.</li>
-        <li>✓ Be part of a positive, community-focused initiative.</li>
-      </ul>
-    </div>
-    <div class="wc-col wc-col-border" id="how">
-      <h2>How It Works</h2>
-      <ol class="wc-steps">
-        <li><span class="wc-step-num">1</span> Kids receive a free adventure card with 25 winter activities.</li>
-        <li><span class="wc-step-num">2</span> Families complete at least 10 activities to earn a prize.</li>
-        <li><span class="wc-step-num">3</span> A QR code connects families to recommended places to go, participating businesses, and special offers.</li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- Partnership Levels -->
-  <section class="wc-pricing" id="levels">
-    <div class="content-wrapper">
-      <h2 style="text-align: center; color: #fff; margin-bottom: 30px;">Choose Your Partnership Level</h2>
-      <div class="wc-tiers">
-
-        <article class="wc-tier">
-          <div class="wc-tier-head" style="background: #fff3d7;">
-            <h3>Community Partner</h3>
-            <div class="wc-price">$50</div>
-          </div>
-          <ul class="check-list">
-            <li>✓ Business name listed in the Winter Challenge Guide</li>
-            <li>✓ Website link</li>
-          </ul>
-          <a href="#join" class="pill-btn-blue" style="margin: 10px 18px 18px;">Choose Community</a>
-        </article>
-
-        <article class="wc-tier">
-          <div class="wc-tier-head" style="background: #bceeee;">
-            <h3>Featured Partner</h3>
-            <div class="wc-price">$100</div>
-          </div>
-          <ul class="check-list">
-            <li>✓ Everything in Community, plus:</li>
-            <li>✓ Business photo + brief description</li>
-            <li>✓ Highlighted in the online guide</li>
-          </ul>
-          <a href="#join" class="pill-btn-blue" style="margin: 10px 18px 18px;">Choose Featured</a>
-        </article>
-
-        <article class="wc-tier">
-          <div class="wc-tier-head" style="background: #edf7b5;">
-            <h3>Adventure Partner</h3>
-            <div class="wc-price">$250</div>
-          </div>
-          <ul class="check-list">
-            <li>✓ Everything in Featured, plus:</li>
-            <li>✓ Dedicated social media spotlight</li>
-            <li>✓ Feature in The Local Lowdown newsletter (600+ subscribers)</li>
-          </ul>
-          <a href="#join" class="pill-btn-blue" style="margin: 10px 18px 18px;">Choose Adventure</a>
-        </article>
-
+  <section class="winter-hero" id="about">
+    <div class="hero-content-wrapper">
+      <div class="hero-text">
+        <h1>
+          <span class="line-top">
+            <span class="sparkle"><svg viewBox="0 0 24 24" fill="none"><line x1="0" y1="4" x2="11" y2="8" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="12" x2="11" y2="12" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="20" x2="11" y2="16" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+            The Vondern
+            <span class="sparkle" style="transform: scaleX(-1);"><svg viewBox="0 0 24 24" fill="none"><line x1="0" y1="4" x2="11" y2="8" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="12" x2="11" y2="12" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="20" x2="11" y2="16" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/></svg></span>
+          </span>
+          Kids Winter Challenge
+        </h1>
+        <p class="hero-subtitle">Be Part of Their Next Family Adventure!</p>
+        <p class="hero-desc">
+          A community-wide challenge getting kids off their screens,
+          out exploring, and supporting local businesses across our region.
+        </p>
       </div>
     </div>
   </section>
 
+  <!-- Stats Bar -->
+  <div class="winter-stats">
+    <div class="stat-item">
+      <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/><line x1="7" y1="15" x2="13" y2="15"/><line x1="7" y1="18" x2="10" y2="18"/></svg>
+      <div class="stat-text">
+        <strong>5,000</strong>
+        <span>Free Adventure Cards</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M7 21v-2a4 4 0 0 1 4-4h2a4 4 0 0 1 4 4v2"/><circle cx="4" cy="9" r="2"/><path d="M2 21v-1a3 3 0 0 1 3-3"/><circle cx="20" cy="9" r="2"/><path d="M22 21v-1a3 3 0 0 0-3-3"/></svg>
+      <div class="stat-text">
+        <strong>Local</strong>
+        <span>Families Exploring</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21l4-10 4 10"/><path d="M3 21l5.5-14L12 11"/><path d="M21 21l-5.5-14L12 11"/><line x1="2" y1="21" x2="22" y2="21"/></svg>
+      <div class="stat-text">
+        <strong>25</strong>
+        <span>Winter Activities</span>
+      </div>
+    </div>
+    <div class="stat-item">
+      <svg class="stat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10l1-6h18l1 6"/><path d="M2 10h20v11a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V10z"/><path d="M10 21V15h4v6"/><path d="M2 10a3 3 0 0 0 5 0 3 3 0 0 0 5 0 3 3 0 0 0 5 0 3 3 0 0 0 5 0"/></svg>
+      <div class="stat-text">
+        <strong>Support</strong>
+        <span>Local Businesses</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Why Partner -->
+  <section class="winter-why">
+    <h2>Why Partner With Vondern?</h2>
+
+    <ul class="why-list">
+      <li>Increase visibility during the slower winter months.</li>
+      <li>Reach families actively looking for things to do.</li>
+      <li>Bring new customers through your doors.</li>
+      <li>Be part of a positive, community-focused initiative.</li>
+    </ul>
+  </section>
+
+  <!-- How It Works -->
+  <section class="winter-how" id="how">
+    <h2><span class="brush-highlight">How It Works</span></h2>
+
+    <ol>
+      <li>
+        Kids receive a free adventure card with
+        <strong>20 winter activities.</strong>
+      </li>
+      <li>
+        Families complete at least 10 activities to earn a prize.
+      </li>
+      <li>
+        A QR code connects families to recommended places to go,
+        participating businesses, and special offers.
+      </li>
+    </ol>
+  </section>
+
+  <!-- Partnership Levels -->
+  <section class="partnership-section" id="levels">
+    <h2><span class="sparkle"><svg viewBox="0 0 24 24" fill="none"><line x1="0" y1="4" x2="11" y2="8" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="12" x2="11" y2="12" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="20" x2="11" y2="16" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/></svg></span> Choose Your Partnership Level <span class="sparkle" style="transform: scaleX(-1);"><svg viewBox="0 0 24 24" fill="none"><line x1="0" y1="4" x2="11" y2="8" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="12" x2="11" y2="12" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/><line x1="0" y1="20" x2="11" y2="16" stroke="#f5c518" stroke-width="2.5" stroke-linecap="round"/></svg></span></h2>
+
+    <div class="partnership-grid">
+
+      <div class="partner-card">
+        <h3>Community Partner</h3>
+        <div class="partner-price">$50</div>
+
+        <ul>
+          <li>Business name listed in the Winter Challenge Guide</li>
+          <li>Website link</li>
+        </ul>
+
+        <a href="#join" class="partner-button">Choose Community</a>
+      </div>
+
+      <div class="partner-card">
+        <h3>Featured Partner</h3>
+        <div class="partner-price">$100</div>
+
+        <ul>
+          <li>Everything in Community, plus:</li>
+          <li>Business photo + brief description</li>
+          <li>Highlighted in the online guide</li>
+        </ul>
+
+        <a href="#join" class="partner-button">Choose Featured</a>
+      </div>
+
+      <div class="partner-card">
+        <h3>Adventure Partner</h3>
+        <div class="partner-price">$250</div>
+
+        <ul>
+          <li>Everything in Featured, plus:</li>
+          <li>Dedicated social media spotlight</li>
+          <li>Feature in The Local Lowdown newsletter (600+ subscribers)</li>
+        </ul>
+
+        <a href="#join" class="partner-button">Choose Adventure</a>
+      </div>
+
+    </div>
+
+    <p class="payment-note">
+      One-time payment. Season-long visibility. No recurring fees.
+    </p>
+  </section>
   <!-- Become a Partner -->
   <section class="wc-join" id="join">
     <div class="content-wrapper">
