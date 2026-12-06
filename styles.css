@@ -4891,3 +4891,280 @@ li {
   background-color: var(--blue);
   transform: translateY(-2px);
 }
+
+/* ═══════════════════════════════════════
+   WINTER CHALLENGE PAGE
+   ═══════════════════════════════════════ */
+
+.wc-subnav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  padding: 12px 4%;
+  background: var(--blue);
+  flex-wrap: wrap;
+}
+
+.wc-subnav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  transition: color 0.3s;
+}
+
+.wc-subnav a:hover {
+  color: var(--aqua-light);
+}
+
+.wc-hero {
+  background: linear-gradient(135deg, #dceff5, #fff);
+  padding: 60px 5% 70px;
+  text-align: center;
+}
+
+.wc-hero h1 {
+  font-family: Inter-black, serif;
+  font-size: clamp(36px, 5vw, 66px);
+  line-height: 1.08;
+  color: var(--blue);
+  margin-bottom: 16px;
+}
+
+.wc-tagline {
+  display: inline-block;
+  background: #fff3c1;
+  padding: 5px 20px;
+  font-family: Inter-bold, serif;
+  font-style: italic;
+  font-size: clamp(18px, 2.5vw, 25px);
+  color: var(--blue);
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.wc-hero p:last-child {
+  font-size: 20px;
+  max-width: 650px;
+  margin: 0 auto;
+  color: #333;
+}
+
+.wc-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #e3f3f3;
+  border-radius: 42px;
+  padding: 24px;
+  gap: 12px;
+  max-width: 1100px;
+  margin: -30px auto 30px;
+  position: relative;
+  z-index: 1;
+}
+
+.wc-stat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  border-right: 1px solid #86b8bf;
+  padding: 8px 0;
+}
+
+.wc-stat:last-child {
+  border-right: 0;
+}
+
+.wc-symbol {
+  font-size: 32px;
+  color: var(--aqua);
+}
+
+.wc-stat strong {
+  display: block;
+  font-family: Inter-black, sans-serif;
+  font-size: 22px;
+  line-height: 1.1;
+  color: var(--blue);
+}
+
+.wc-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 50px 5%;
+}
+
+.wc-col h2 {
+  margin-bottom: 16px;
+}
+
+.wc-col-border {
+  border-left: 1px solid #b4c8cd;
+  padding-left: 36px;
+}
+
+.wc-steps {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0;
+  counter-reset: steps;
+}
+
+.wc-steps li {
+  position: relative;
+  padding-left: 48px;
+  margin: 14px 0;
+  line-height: 1.6;
+}
+
+.wc-step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--aqua);
+  color: #fff;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-weight: bold;
+  font-size: 15px;
+  position: absolute;
+  left: 0;
+  top: 2px;
+}
+
+.wc-pricing {
+  background: var(--blue);
+  padding: 50px 5% 60px;
+}
+
+.wc-pricing .content-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.wc-tiers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1100px;
+  width: 100%;
+}
+
+.wc-tier {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.wc-tier-head {
+  text-align: center;
+  padding: 20px 12px;
+}
+
+.wc-tier-head h3 {
+  margin-bottom: 6px;
+}
+
+.wc-price {
+  font-family: Inter-black, sans-serif;
+  font-size: 44px;
+  line-height: 1;
+  color: var(--blue);
+}
+
+.wc-tier .check-list {
+  padding: 10px 22px;
+  flex: 1;
+}
+
+.wc-tier .pill-btn-blue {
+  text-align: center;
+  display: block;
+}
+
+.wc-join {
+  padding: 60px 5%;
+  background: #f8faf9;
+}
+
+.wc-page .content-wrapper {
+  display: block;
+  grid-template-columns: none;
+}
+
+.wc-join-cta {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.wc-questions {
+  text-align: center;
+  background: #eaf0f5;
+  border-radius: 16px;
+  padding: 30px;
+  max-width: 500px;
+  margin: 40px auto 0;
+}
+
+.wc-questions h3 {
+  margin-bottom: 4px;
+}
+
+.wc-questions p {
+  margin-bottom: 16px;
+}
+
+.wc-faq {
+  padding: 60px 5%;
+}
+
+/* Winter Challenge Responsive */
+@media (max-width: 900px) {
+  .wc-stats {
+    grid-template-columns: 1fr 1fr;
+    border-radius: 20px;
+    margin: -20px 5% 20px;
+  }
+
+  .wc-stat {
+    border-right: 0;
+    justify-content: flex-start;
+  }
+
+  .wc-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .wc-col-border {
+    border-left: 0;
+    padding-left: 0;
+    border-top: 1px solid #b4c8cd;
+    padding-top: 30px;
+  }
+
+  .wc-tiers {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+
+  .wc-subnav {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .wc-stats {
+    grid-template-columns: 1fr;
+  }
+}
